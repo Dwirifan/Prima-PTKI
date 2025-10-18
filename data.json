@@ -1,0 +1,26 @@
+{
+    "toko": [
+        {
+            "nama": "sabun",
+            "tipe": "Kebutuhan rumah",
+            "harga": 10000,
+            "stok": 2
+        }
+    ],
+    "belanja": [
+        {
+            "nama": "sabun",
+            "tipe": "Kebutuhan rumah",
+            "jumlah": 7,
+            "total": 70000
+        }
+    ],
+    "penjualan": [
+        {
+            "nama": "sabun",
+            "jumlah": 7,
+            "total": 70000,
+            "tanggal": "2025-10-18 13:26:01"
+        }
+    ]
+}
